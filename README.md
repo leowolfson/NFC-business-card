@@ -2,11 +2,12 @@
 
 A custom business card designed as a printed circuit board (PCB). It combines NFC technology, electronics, and my personal branding in a pocket-sized design.
 
-![Angled 3D render of the NFC business card]()
+<img width="675" height="547" alt="PCB photo 6" src="https://github.com/user-attachments/assets/731fea34-50e2-482a-b0d2-8723be7e4357" />
+
 
 ## About the project
 
-I wanted to create a business card that was more interesting than a traditional paper card and reflected my interests in electronics, programming, and hardware design.
+Following instructions from Hack Club's Advent day 3 I made a business card with an NFC chip.
 
 The card uses a PCB antenna and an NFC tag IC. The goal is to share my portfolio by tapping the card with an NFC-enabled phone. The design also includes an LED circuit intended to indicate when energy is available from the reader, without a battery.
 
@@ -35,21 +36,21 @@ The black solder mask, white silkscreen, and custom technology-themed icons give
 
 The schematic connects the NFC tag IC to the antenna and includes the LED, current-limiting resistor, and capacitor.
 
-![NFC business card schematic in KiCad]()
+<img width="763" height="597" alt="PCB photo 4" src="https://github.com/user-attachments/assets/591a7e48-4ec9-431f-8518-80ccbd5b4c6a" />
 
 ### PCB Layout
 
 The PCB layout places the electronics beside a rectangular antenna, leaving room for my name, website, GitHub username, and artwork.
 
-![Routed PCB layout in KiCad]()
+<img width="635" height="453" alt="PCB photo 5" src="https://github.com/user-attachments/assets/a35ad273-5ca6-4740-804f-a9eae403c1e9" />
 
 ## PCB Renders
 
 | Front | Back |
 | :---: | :---: |
-| ![Front of the PCB]() | ![Back of the PCB]() |
+| <img width="980" height="586" alt="PCB photo 1" src="https://github.com/user-attachments/assets/40d00556-60d1-4cf4-b4e0-5eb116df4fea" /> | <img width="1001" height="593" alt="PCB photo 2" src="https://github.com/user-attachments/assets/778e5f42-27f2-415d-afc2-1e54af2d813c" /> |
 
-![Close-up 3D view of the business card]()
+<img width="412" height="565" alt="PCB photo 3" src="https://github.com/user-attachments/assets/d51ebe4d-fb97-4ebf-b0cc-d8b4db7afb1d" />
 
 ## Next Steps
 
