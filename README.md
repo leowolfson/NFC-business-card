@@ -54,7 +54,7 @@ The PCB layout places the electronics beside a rectangular antenna, leaving room
 
 ## Next Steps
 
-- Manufacture and assemble the PCB.
+- Buy pCb the price is $31.76 but I think there is a new user discount on it
 - Program the NFC tag with my portfolio URL.
 - Test NFC scanning on compatible phones.
 - Verify LED operation and evaluate the antenna's read range.
